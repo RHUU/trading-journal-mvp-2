@@ -1,0 +1,3 @@
+/* minimal reset and simple fonts */
+body { margin:0; padding:0; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; }
+input, select, button { font-family: inherit; font-size: 14px; }
